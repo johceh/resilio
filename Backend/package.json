@@ -1,0 +1,41 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "prisma generate && tsc",
+    "start": "node dist/index.js",
+    "db:generate": "prisma generate",
+    "test": "tsx --test src/features/career-assessment/career-assessment.calculator.test.ts src/features/financial-simulator/financial-simulator.calculator.test.ts src/features/career-transition/career-transition.recommender.test.ts src/features/job-matching/job-matching.matcher.test.ts src/features/reskilling/reskilling.generator.test.ts src/routes/health.routes.test.ts src/features/auth/auth.routes.test.ts src/routes/not-found.routes.test.ts src/features/career-assessment/career-assessment.validation.routes.test.ts",
+    "test:db": "tsx --test src/routes/health.db.routes.test.ts",
+    "test:integration": "tsx --test src/routes/saved-data.integration.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.19.4",
+    "@types/pg": "^8.23.1",
+    "prisma": "^7.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
