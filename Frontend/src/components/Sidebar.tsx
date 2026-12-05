@@ -34,7 +34,7 @@ function Sidebar({
     <div className="h-16 min-h-16 flex items-center justify-between gap-3 px-5 border-b border-slate-100">
       <div className="flex items-center gap-3">
         <img
-          src="/src/assets/gemini-svg.svg"
+          src="../assets/gemini-svg.svg"
           alt="Resilio Logo"
           className="w-8 h-8 shrink-0 object-contain"
         />
@@ -117,21 +117,7 @@ function Sidebar({
       </div>
 
 
-      {/* User Profile */}
-      <div className="shrink-0 border-t border-slate-200 p-5 flex items-center gap-3">
-        <div className="w-8 h-8 shrink-0 rounded-full bg-deep-navy text-white flex items-center justify-center text-xs">
-          AP
-        </div>
-
-        <div className="min-w-0">
-          <p className="text-xs font-semibold text-deep-navy truncate">
-            Alex Pratama
-          </p>
-          <p className="text-[10px] text-slate-500 truncate">
-            Employed · Operations
-          </p>
-        </div>
-      </div>
+      
     </aside>
   );
 }
